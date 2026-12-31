@@ -10,12 +10,12 @@ CC0 content in this repository:
   - images: artifacts/hugo/static/images/ and other images we made
   - drafts and published sources: files/
 
-MIT code in this repository:
+MITNC-1.1 code in this repository:
   - site code: artifacts/hugo/layouts/, artifacts/hugo/assets/,
     artifacts/hugo/Makefile, artifacts/hugo/hugo.toml, artifacts/scripts/,
     artifacts/terraform/ and the top-level Makefile and scripts
 
-Site code is licensed under the MIT License (LICENSE). Site content and images
+Site code is licensed under the MITNC-1.1 License (LICENSE). Site content and images
 that the GEUL project produced are dedicated to the public
 domain under CC0 1.0 Universal
 (https://creativecommons.org/publicdomain/zero/1.0/legalcode). No separate
@@ -23,7 +23,7 @@ CC0 text file is kept here; the legal code at that address applies.
 
 Versions released before 2026-11-14 under CC0 remain CC0.
 
-Third-party material keeps its own license and is covered by neither MIT nor
+Third-party material keeps its own license and is covered by neither MITNC-1.1 nor
 CC0 above: web fonts loaded from Google Fonts at runtime (SIL Open Font License 1.1), listed below; they are not redistributed here.
 
 * Noto Serif, Noto Serif KR, Noto Serif JP, Noto Serif SC, Noto Serif Hebrew
